@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Arabic List",
+    "url": "https://iptv-org.github.io/iptv/languages/ara.m3u"
+  },
+  {
+    "name": "Kids",
+    "url": "https://iptv-org.github.io/iptv/categories/kids.m3u"
+  },
+  {
+    "name": "UAE",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/ae.m3u"
+  },
+  {
+    "name": "Qatar",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/qa.m3u"
+  },
+  {
+    "name": "Morocco",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/ma.m3u"
+  },
+   {
+    "name": "Sudan",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/sd.m3u"
+  },
+   {
+    "name": "Egypt",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/eg.m3u"
+  },
+  {
+    "name": "Saudi Arabia",
+    "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/sa.m3u"
+  },
+   {
+    "name": "English List",
+    "url": "https://iptv-org.github.io/iptv/languages/eng.m3u"
+  }
+]
