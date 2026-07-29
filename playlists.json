@@ -4,7 +4,7 @@
     "frequency_minutes": 20,
     "duration_seconds": 15,
     "type": "video", 
-    "content_url": "https://your-server.com/commercial.mp4"
+    "content_url": "https://github.com/khrtitt/FutureIPTV-Data/tree/main/media/ad.mp4"
   },
   "playlists": [
     {
