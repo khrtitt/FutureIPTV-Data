@@ -1,5 +1,13 @@
-[
-  {
+{
+  "adConfig": {
+    "enabled": true,
+    "frequency_minutes": 20,
+    "duration_seconds": 15,
+    "type": "video", 
+    "content_url": "https://your-server.com/commercial.mp4"
+  },
+  "playlists": [
+    {
     "name": "Arabic List",
     "url": "https://iptv-org.github.io/iptv/languages/ara.m3u"
   },
@@ -35,4 +43,5 @@
     "name": "English List",
     "url": "https://iptv-org.github.io/iptv/languages/eng.m3u"
   }
-]
+  ]
+}
